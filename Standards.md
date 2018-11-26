@@ -1,0 +1,1 @@
+To help the new comer in understanding that from where one should start and what sequence one should follow for incremental learning, we have designed _standards_ ranges from 0 to 5.
