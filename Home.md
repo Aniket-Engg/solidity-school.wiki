@@ -5,4 +5,4 @@ Solidity has become a dominant language for smart contracts development. Right n
 
 * To know, how you can learn from this repository, visit [How To Learn](https://github.com/Aniket-Engg/solidity-school/wiki/How-to-learn)
 * To know about the standards, visit [Standards](https://github.com/Aniket-Engg/solidity-school/wiki/Standards)
-* To know, how to contribution here, visit [Contribution Guidelines](https://github.com/Aniket-Engg/solidity-school/wiki/Contribution-Guidelines)
+* To know, how to contribute here, visit [Contribution Guidelines](https://github.com/Aniket-Engg/solidity-school/wiki/Contribution-Guidelines)
