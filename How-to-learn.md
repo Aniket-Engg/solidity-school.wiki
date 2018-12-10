@@ -1,4 +1,8 @@
-This repository is dedicated to early Solidity developers. When one of them visit this for the purpose of learning, He/She should start from `standard 0`. Each standard contains some folder of assignment. These folders should be followed the sequence signified by the first letter/digit (e.g: 1,2,3....etc).
+This repository is dedicated to early Solidity developers who are eager to learn!
+
+# How to Learn 
+
+When one of them visit this for the purpose of learning, He/She should start from `standard 0`. Each standard contains some folder of assignment. These folders should be followed the sequence signified by the first letter/digit (e.g: 1,2,3....etc).
 
 A folder with prefix `1_` should be visited at very first.
 
