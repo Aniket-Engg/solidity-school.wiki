@@ -1,4 +1,4 @@
-Like a regular one, this schools also has standards!
+Like a regular one, this school also has standards!
 
 # Standards
 
